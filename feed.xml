@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 5: Systems and loops – how rules become a game that lasts</title>
+      <description>Core loops, loops and arcs, sources and sinks, engines and brakes, and the players who break every system.</description>
+      <itunes:summary>Core loops, loops and arcs, sources and sinks, engines and brakes, and the players who break every system.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-05-systeme-schleifen.mp3" length="16905238" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-05-systeme-schleifen</guid>
+      <pubDate>Thu, 03 Dec 2026 18:11:39 GMT</pubDate>
+      <itunes:duration>1056</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 4: Decisions and information – what makes a choice interesting</title>
       <description>Dominant strategies, input and output randomness, hidden information, and why fair is what feels fair.</description>
       <itunes:summary>Dominant strategies, input and output randomness, hidden information, and why fair is what feels fair.</itunes:summary>
