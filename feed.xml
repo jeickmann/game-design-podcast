@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Game Design Notes</title>
+    <title>Fun on Purpose</title>
     <link>https://jeickmann.github.io/game-design-podcast/</link>
     <atom:link href="https://jeickmann.github.io/game-design-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <description>A private learning journey through game design theory: two hosts, one module per episode.</description>
-    <itunes:summary>A private learning journey through game design theory: two hosts, one module per episode.</itunes:summary>
-    <itunes:author>Game Design Notes</itunes:author>
+    <description>Game design theory for people who actually build games. Two hosts, one module per episode.</description>
+    <itunes:summary>Game design theory for people who actually build games. Two hosts, one module per episode.</itunes:summary>
+    <itunes:author>Fun on Purpose</itunes:author>
     <itunes:image href="https://jeickmann.github.io/game-design-podcast/cover.png"/>
     <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
