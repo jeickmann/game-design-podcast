@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 3: Target audience and niche – why 'for everyone' is for no one</title>
+      <description>The average pilot who never existed, personas, true fans, and how niche games like Dwarf Fortress grow without losing their core.</description>
+      <itunes:summary>The average pilot who never existed, personas, true fans, and how niche games like Dwarf Fortress grow without losing their core.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-03-zielgruppe-nische.mp3" length="16919448" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-03-zielgruppe-nische</guid>
+      <pubDate>Thu, 03 Dec 2026 15:56:21 GMT</pubDate>
+      <itunes:duration>1057</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 2: Taking games apart – MDA and Schell's lenses</title>
       <description>Rules, behavior, feelings: how to analyze a game, and why you should design backwards from the feeling.</description>
       <itunes:summary>Rules, behavior, feelings: how to analyze a game, and why you should design backwards from the feeling.</itunes:summary>
