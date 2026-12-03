@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 2: Taking games apart – MDA and Schell's lenses</title>
+      <description>Rules, behavior, feelings: how to analyze a game, and why you should design backwards from the feeling.</description>
+      <itunes:summary>Rules, behavior, feelings: how to analyze a game, and why you should design backwards from the feeling.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-02-analyse-rahmen.mp3" length="17569375" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-02-analyse-rahmen</guid>
+      <pubDate>Thu, 03 Dec 2026 15:24:09 GMT</pubDate>
+      <itunes:duration>1098</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 1: Fun and Motivation – why fun is not the same for everyone</title>
       <description>Why players enjoy games for different reasons, and what that means when you design for more than yourself.</description>
       <itunes:summary>Why players enjoy games for different reasons, and what that means when you design for more than yourself.</itunes:summary>

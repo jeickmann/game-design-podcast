@@ -7,5 +7,14 @@
     "bytes": 12201525,
     "seconds": 762,
     "pubdate": 1796309686
+  },
+  {
+    "guid": "modul-02-analyse-rahmen",
+    "file": "modul-02-analyse-rahmen.mp3",
+    "title": "Module 2: Taking games apart \u2013 MDA and Schell's lenses",
+    "description": "Rules, behavior, feelings: how to analyze a game, and why you should design backwards from the feeling.",
+    "bytes": 17569375,
+    "seconds": 1098,
+    "pubdate": 1796311449
   }
 ]
