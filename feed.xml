@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Game Design Notes</title>
+    <link>https://jeickmann.github.io/game-design-podcast/</link>
+    <atom:link href="https://jeickmann.github.io/game-design-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>A private learning journey through game design theory: two hosts, one module per episode.</description>
+    <itunes:summary>A private learning journey through game design theory: two hosts, one module per episode.</itunes:summary>
+    <itunes:author>Game Design Notes</itunes:author>
+    <itunes:image href="https://jeickmann.github.io/game-design-podcast/cover.png"/>
+    <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Module 1: Fun and Motivation – why fun is not the same for everyone</title>
+      <description>Why players enjoy games for different reasons, and what that means when you design for more than yourself.</description>
+      <itunes:summary>Why players enjoy games for different reasons, and what that means when you design for more than yourself.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-01-spass-motivation.mp3" length="12201525" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-01-spass-motivation</guid>
+      <pubDate>Thu, 03 Dec 2026 14:54:46 GMT</pubDate>
+      <itunes:duration>762</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
