@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 9: Game feel – why a button press can make or break your game</title>
+      <description>Swink's building blocks, latency thresholds, Mario's jump, Celeste's hidden forgiveness, juice, screenshake and hitstop, rumble, and why slow games need feel too.</description>
+      <itunes:summary>Swink's building blocks, latency thresholds, Mario's jump, Celeste's hidden forgiveness, juice, screenshake and hitstop, rumble, and why slow games need feel too.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-09-game-feel.mp3" length="20848265" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-09-game-feel</guid>
+      <pubDate>Fri, 04 Dec 2026 14:09:40 GMT</pubDate>
+      <itunes:duration>1302</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 8: Narrative through systems – stories nobody wrote</title>
       <description>Embedded vs. emergent stories, apophenia and RimWorld, Boatmurdered, names and memory from XCOM to Nemesis, and why stories players retell are a small game's best marketing.</description>
       <itunes:summary>Embedded vs. emergent stories, apophenia and RimWorld, Boatmurdered, names and memory from XCOM to Nemesis, and why stories players retell are a small game's best marketing.</itunes:summary>

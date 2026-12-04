@@ -79,5 +79,14 @@
     "bytes": 18055043,
     "seconds": 1128,
     "pubdate": 1796393357
+  },
+  {
+    "guid": "modul-09-game-feel",
+    "file": "modul-09-game-feel.mp3",
+    "title": "Module 9: Game feel \u2013 why a button press can make or break your game",
+    "description": "Swink's building blocks, latency thresholds, Mario's jump, Celeste's hidden forgiveness, juice, screenshake and hitstop, rumble, and why slow games need feel too.",
+    "bytes": 20848265,
+    "seconds": 1302,
+    "pubdate": 1796393380
   }
 ]
