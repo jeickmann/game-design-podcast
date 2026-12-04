@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 6: Learning curve and onboarding – how players learn your game</title>
+      <description>From Mario's World 1-1 to Factorio's cancelled tutorial: teaching through level design, the flow channel, unlocking complexity, and welcoming players back after a break.</description>
+      <itunes:summary>From Mario's World 1-1 to Factorio's cancelled tutorial: teaching through level design, the flow channel, unlocking complexity, and welcoming players back after a break.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-06-lernkurve-onboarding.mp3" length="16372758" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-06-lernkurve-onboarding</guid>
+      <pubDate>Fri, 04 Dec 2026 13:55:43 GMT</pubDate>
+      <itunes:duration>1023</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 5: Systems and loops – how rules become a game that lasts</title>
       <description>Core loops, loops and arcs, sources and sinks, engines and brakes, and the players who break every system.</description>
       <itunes:summary>Core loops, loops and arcs, sources and sinks, engines and brakes, and the players who break every system.</itunes:summary>

@@ -43,5 +43,14 @@
     "bytes": 16905238,
     "seconds": 1056,
     "pubdate": 1796321499
+  },
+  {
+    "guid": "modul-06-lernkurve-onboarding",
+    "file": "modul-06-lernkurve-onboarding.mp3",
+    "title": "Module 6: Learning curve and onboarding \u2013 how players learn your game",
+    "description": "From Mario's World 1-1 to Factorio's cancelled tutorial: teaching through level design, the flow channel, unlocking complexity, and welcoming players back after a break.",
+    "bytes": 16372758,
+    "seconds": 1023,
+    "pubdate": 1796392543
   }
 ]
