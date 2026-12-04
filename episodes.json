@@ -52,5 +52,14 @@
     "bytes": 16372758,
     "seconds": 1023,
     "pubdate": 1796392543
+  },
+  {
+    "guid": "modul-07-playtesting",
+    "file": "modul-07-playtesting.mp3",
+    "title": "Module 7: Playtesting with other people \u2013 what your game does when you're not in the room",
+    "description": "Why you're the worst tester of your own game, how Valve and Halo watched players, and how to run your first test with strangers on a single evening.",
+    "bytes": 18536950,
+    "seconds": 1158,
+    "pubdate": 1796392692
   }
 ]

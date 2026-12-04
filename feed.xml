@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 7: Playtesting with other people – what your game does when you're not in the room</title>
+      <description>Why you're the worst tester of your own game, how Valve and Halo watched players, and how to run your first test with strangers on a single evening.</description>
+      <itunes:summary>Why you're the worst tester of your own game, how Valve and Halo watched players, and how to run your first test with strangers on a single evening.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-07-playtesting.mp3" length="18536950" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-07-playtesting</guid>
+      <pubDate>Fri, 04 Dec 2026 13:58:12 GMT</pubDate>
+      <itunes:duration>1158</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 6: Learning curve and onboarding – how players learn your game</title>
       <description>From Mario's World 1-1 to Factorio's cancelled tutorial: teaching through level design, the flow channel, unlocking complexity, and welcoming players back after a break.</description>
       <itunes:summary>From Mario's World 1-1 to Factorio's cancelled tutorial: teaching through level design, the flow channel, unlocking complexity, and welcoming players back after a break.</itunes:summary>
