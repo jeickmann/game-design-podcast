@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 8: Narrative through systems – stories nobody wrote</title>
+      <description>Embedded vs. emergent stories, apophenia and RimWorld, Boatmurdered, names and memory from XCOM to Nemesis, and why stories players retell are a small game's best marketing.</description>
+      <itunes:summary>Embedded vs. emergent stories, apophenia and RimWorld, Boatmurdered, names and memory from XCOM to Nemesis, and why stories players retell are a small game's best marketing.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-08-erzaehlung-systeme.mp3" length="18055043" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-08-erzaehlung-systeme</guid>
+      <pubDate>Fri, 04 Dec 2026 14:09:17 GMT</pubDate>
+      <itunes:duration>1128</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Special: Ideas that survive – Taleb, antifragility and cheap experiments</title>
       <description>Which game ideas gain from disorder, from Dota and PUBG mods to jam prototypes, via Taleb's asymmetry, tinkering, via negativa, Lindy and the barbell.</description>
       <itunes:summary>Which game ideas gain from disorder, from Dota and PUBG mods to jam prototypes, via Taleb's asymmetry, tinkering, via negativa, Lindy and the barbell.</itunes:summary>
