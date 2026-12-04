@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 14: Session design and pacing – tension in twenty minutes</title>
+      <description>Why tension needs peaks and breaths inside a short session, how Left 4 Dead, Civilization and Stardew Valley shape time, and when "one more turn" turns unhealthy.</description>
+      <itunes:summary>Why tension needs peaks and breaths inside a short session, how Left 4 Dead, Civilization and Stardew Valley shape time, and when "one more turn" turns unhealthy.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-14-session-tempo.mp3" length="17475752" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-14-session-tempo</guid>
+      <pubDate>Fri, 04 Dec 2026 20:23:45 GMT</pubDate>
+      <itunes:duration>1092</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 13: Readability and interface – what the player needs to see</title>
       <description>Why the interface is game design rather than decoration, how sims like Factorio, RimWorld and Oxygen Not Included show state and cause, and how to stay readable for every player.</description>
       <itunes:summary>Why the interface is game design rather than decoration, how sims like Factorio, RimWorld and Oxygen Not Included show state and cause, and how to stay readable for every player.</itunes:summary>
