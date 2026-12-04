@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Special: Ideas that survive – Taleb, antifragility and cheap experiments</title>
+      <description>Which game ideas gain from disorder, from Dota and PUBG mods to jam prototypes, via Taleb's asymmetry, tinkering, via negativa, Lindy and the barbell.</description>
+      <itunes:summary>Which game ideas gain from disorder, from Dota and PUBG mods to jam prototypes, via Taleb's asymmetry, tinkering, via negativa, Lindy and the barbell.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-q-ideen-ueberleben.mp3" length="17769577" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-q-ideen-ueberleben</guid>
+      <pubDate>Fri, 04 Dec 2026 13:58:31 GMT</pubDate>
+      <itunes:duration>1110</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 7: Playtesting with other people – what your game does when you're not in the room</title>
       <description>Why you're the worst tester of your own game, how Valve and Halo watched players, and how to run your first test with strangers on a single evening.</description>
       <itunes:summary>Why you're the worst tester of your own game, how Valve and Halo watched players, and how to run your first test with strangers on a single evening.</itunes:summary>
