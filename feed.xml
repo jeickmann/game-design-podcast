@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 13: Readability and interface – what the player needs to see</title>
+      <description>Why the interface is game design rather than decoration, how sims like Factorio, RimWorld and Oxygen Not Included show state and cause, and how to stay readable for every player.</description>
+      <itunes:summary>Why the interface is game design rather than decoration, how sims like Factorio, RimWorld and Oxygen Not Included show state and cause, and how to stay readable for every player.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-13-lesbarkeit-interface.mp3" length="18922309" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-13-lesbarkeit-interface</guid>
+      <pubDate>Fri, 04 Dec 2026 20:23:22 GMT</pubDate>
+      <itunes:duration>1182</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 12: Replayability and procedural generation – why the tenth run still surprises</title>
       <description>Why variety only matters when it changes decisions, how Spelunky, Dead Cells and Into the Breach mix handmade and random, and what seeds and daily runs add.</description>
       <itunes:summary>Why variety only matters when it changes decisions, how Spelunky, Dead Cells and Into the Breach mix handmade and random, and what seeds and daily runs add.</itunes:summary>
