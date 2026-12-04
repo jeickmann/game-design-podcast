@@ -106,5 +106,14 @@
     "bytes": 17604065,
     "seconds": 1100,
     "pubdate": 1796415754
+  },
+  {
+    "guid": "modul-12-wiederspielwert-prozedural",
+    "file": "modul-12-wiederspielwert-prozedural.mp3",
+    "title": "Module 12: Replayability and procedural generation \u2013 why the tenth run still surprises",
+    "description": "Why variety only matters when it changes decisions, how Spelunky, Dead Cells and Into the Breach mix handmade and random, and what seeds and daily runs add.",
+    "bytes": 17193630,
+    "seconds": 1074,
+    "pubdate": 1796415775
   }
 ]
