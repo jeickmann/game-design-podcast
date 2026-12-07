@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 16: Space and levels – how paths, sightlines and density steer the player</title>
+      <description>Weenies, Lynch's mental map, quiet guidance vs. yellow paint, Dark Souls shortcuts and StarCraft chokepoints – how space steers players without text, in first person and top-down.</description>
+      <itunes:summary>Weenies, Lynch's mental map, quiet guidance vs. yellow paint, Dark Souls shortcuts and StarCraft chokepoints – how space steers players without text, in first person and top-down.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-16-raum-level.mp3" length="17640428" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-16-raum-level</guid>
+      <pubDate>Mon, 07 Dec 2026 20:43:10 GMT</pubDate>
+      <itunes:duration>1102</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 15: Scope and prototyping – find the fun, then finish</title>
       <description>Why the fun is found rather than made, how paper prototypes, greyboxes, jams and vertical slices find it cheaply, and how to cut scope and actually finish.</description>
       <itunes:summary>Why the fun is found rather than made, how paper prototypes, greyboxes, jams and vertical slices find it cheaply, and how to cut scope and actually finish.</itunes:summary>
