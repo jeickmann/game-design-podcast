@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 21: Case study Into the Breach – show everything, roll nothing</title>
+      <description>Into the Breach taken apart with our rules of thumb: the price of complete information, push instead of damage, the power grid as a shared life bar and time travel as the restart.</description>
+      <itunes:summary>Into the Breach taken apart with our rules of thumb: the price of complete information, push instead of damage, the power grid as a shared life bar and time travel as the restart.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-21-fall-into-the-breach.mp3" length="17780026" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-21-fall-into-the-breach</guid>
+      <pubDate>Mon, 07 Dec 2026 20:45:02 GMT</pubDate>
+      <itunes:duration>1111</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 20: AI opponents and characters – readable, not clever</title>
       <description>Why good game AI plays to lose: telegraphing, enemy roles in Halo, the four Pac-Man ghosts, F.E.A.R.'s barks, Alien: Isolation's two brains and Civilization's honest cheating.</description>
       <itunes:summary>Why good game AI plays to lose: telegraphing, enemy roles in Halo, the four Pac-Man ghosts, F.E.A.R.'s barks, Alien: Isolation's two brains and Civilization's honest cheating.</itunes:summary>
