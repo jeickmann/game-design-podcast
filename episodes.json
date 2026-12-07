@@ -178,5 +178,14 @@
     "bytes": 18429535,
     "seconds": 1151,
     "pubdate": 1796676259
+  },
+  {
+    "guid": "modul-20-ki-gegner",
+    "file": "modul-20-ki-gegner.mp3",
+    "title": "Module 20: AI opponents and characters \u2013 readable, not clever",
+    "description": "Why good game AI plays to lose: telegraphing, enemy roles in Halo, the four Pac-Man ghosts, F.E.A.R.'s barks, Alien: Isolation's two brains and Civilization's honest cheating.",
+    "bytes": 18959089,
+    "seconds": 1184,
+    "pubdate": 1796676280
   }
 ]

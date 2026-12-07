@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 20: AI opponents and characters – readable, not clever</title>
+      <description>Why good game AI plays to lose: telegraphing, enemy roles in Halo, the four Pac-Man ghosts, F.E.A.R.'s barks, Alien: Isolation's two brains and Civilization's honest cheating.</description>
+      <itunes:summary>Why good game AI plays to lose: telegraphing, enemy roles in Halo, the four Pac-Man ghosts, F.E.A.R.'s barks, Alien: Isolation's two brains and Civilization's honest cheating.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-20-ki-gegner.mp3" length="18959089" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-20-ki-gegner</guid>
+      <pubDate>Mon, 07 Dec 2026 20:44:40 GMT</pubDate>
+      <itunes:duration>1184</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 19: Case study Slay the Spire – every gift has a price</title>
       <description>Enemy intents, card picks that cost consistency, a map where you choose your own difficulty, Ascension above a real ending – and where the game breaks our rules and still works.</description>
       <itunes:summary>Enemy intents, card picks that cost consistency, a map where you choose your own difficulty, Ascension above a real ending – and where the game breaks our rules and still works.</itunes:summary>
