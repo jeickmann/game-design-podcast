@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 18: Audio – sound as information, not wallpaper</title>
+      <description>What a sound tells the player: warning before the hit, a mix with a ranking, music that follows the game state, silence as a tool, subtitles and visualized sound – and what a solo developer can afford.</description>
+      <itunes:summary>What a sound tells the player: warning before the hit, a mix with a ranking, music that follows the game state, silence as a tool, subtitles and visualized sound – and what a solo developer can afford.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-18-audio.mp3" length="19397528" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-18-audio</guid>
+      <pubDate>Mon, 07 Dec 2026 20:43:55 GMT</pubDate>
+      <itunes:duration>1212</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 17: Case study FTL – greed, floor plans and fair unfairness</title>
       <description>No new rules: FTL taken apart with the ones we have – a rebel fleet that punishes greed, a ship you read like a floor plan, and two rules it breaks without losing its players.</description>
       <itunes:summary>No new rules: FTL taken apart with the ones we have – a rebel fleet that punishes greed, a ship you read like a floor plan, and two rules it breaks without losing its players.</itunes:summary>

@@ -160,5 +160,14 @@
     "bytes": 19485300,
     "seconds": 1217,
     "pubdate": 1796676212
+  },
+  {
+    "guid": "modul-18-audio",
+    "file": "modul-18-audio.mp3",
+    "title": "Module 18: Audio \u2013 sound as information, not wallpaper",
+    "description": "What a sound tells the player: warning before the hit, a mix with a ranking, music that follows the game state, silence as a tool, subtitles and visualized sound \u2013 and what a solo developer can afford.",
+    "bytes": 19397528,
+    "seconds": 1212,
+    "pubdate": 1796676235
   }
 ]
