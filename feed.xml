@@ -13,6 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Module 19: Case study Slay the Spire – every gift has a price</title>
+      <description>Enemy intents, card picks that cost consistency, a map where you choose your own difficulty, Ascension above a real ending – and where the game breaks our rules and still works.</description>
+      <itunes:summary>Enemy intents, card picks that cost consistency, a map where you choose your own difficulty, Ascension above a real ending – and where the game breaks our rules and still works.</itunes:summary>
+      <enclosure url="https://jeickmann.github.io/game-design-podcast/episodes/modul-19-fall-slay-the-spire.mp3" length="18429535" type="audio/mpeg"/>
+      <guid isPermaLink="false">modul-19-fall-slay-the-spire</guid>
+      <pubDate>Mon, 07 Dec 2026 20:44:19 GMT</pubDate>
+      <itunes:duration>1151</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Module 18: Audio – sound as information, not wallpaper</title>
       <description>What a sound tells the player: warning before the hit, a mix with a ranking, music that follows the game state, silence as a tool, subtitles and visualized sound – and what a solo developer can afford.</description>
       <itunes:summary>What a sound tells the player: warning before the hit, a mix with a ranking, music that follows the game state, silence as a tool, subtitles and visualized sound – and what a solo developer can afford.</itunes:summary>
